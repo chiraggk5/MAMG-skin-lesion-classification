@@ -40,3 +40,4 @@ docs/WALKTHROUGH.md
 docs/CLAIMS_GUARDRAIL.md
 # slide decks and their drafts live outside the repository
 presentation/
+build_full_history.sh
